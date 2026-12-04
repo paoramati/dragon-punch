@@ -1,16 +1,19 @@
 # Dragon Punch
 
-A browser-based beat 'em up project inspired by classic side-scrolling arcade games such as *Double Dragon*.
+A playable, browser-based arcade beat 'em up. Fight through a neon-soaked harbor district as Kai, the Street Dragon, and take down the dock boss Iron Jaw.
 
-**Status: project scaffold only. No gameplay has been implemented.**
+## Play
 
-## Current state
+Open `index.html` in a modern browser, or use the GitHub Pages deployment once enabled.
 
-- Static HTML/CSS application shell.
-- Responsive canvas viewport.
-- Minimal browser bootstrap and resize handling.
-- Playwright smoke tests and GitHub Actions checks.
-- No player, enemies, combat, levels, physics, animation, sound, or game loop.
+- **Move:** Arrow keys or WASD (up/down changes your lane)
+- **Punch:** J — quick, repeatable strikes
+- **Heavy:** K — slower, harder-hitting attack
+- **Dragon Burst:** L — powerful area strike; one full-charge super move
+- **Sound:** M — toggle synthesized arcade sound effects
+- **Touch:** on-screen movement and attack controls
+
+Defeat ten dock thugs to summon Iron Jaw. Pick up glowing first-aid kits to recover health. Chain hits for score bonuses, conserve your Dragon Burst, and beat the boss to win.
 
 ## Development
 
@@ -23,21 +26,13 @@ npm run check
 npm run test:smoke
 ```
 
-Open `index.html` directly in a browser to inspect the current shell. No build step or runtime dependencies are required.
-
-## Planned direction
-
-The intended project is an original side-scrolling beat 'em up with arcade-style cooperative action. The Double Dragon reference describes the genre and broad feel only; characters, setting, art, music, levels, and mechanics will be original.
-
-Gameplay design and implementation are intentionally deferred.
+No build step or runtime dependencies are required. The game uses Canvas 2D and procedurally drawn original characters and environments; audio is synthesized with Web Audio.
 
 ## Project layout
 
-- `index.html`, `styles.css`: application shell and presentation.
-- `src/main.js`: canvas setup and viewport sizing only.
-- `tests/smoke.test.js`: browser startup and layout checks.
+- `index.html`, `styles.css`: game shell, HUD controls, responsive layout.
+- `src/main.js`: game loop, rendering, combat, enemy AI, waves, pickups, audio.
+- `tests/smoke.test.js`: browser startup, gameplay boot, controls and responsive layout.
 - `.github/workflows/check.yml`: syntax and browser-test CI.
 
-## Scope rule
-
-Keep this repository at scaffold level until gameplay requirements are explicitly defined. Do not add placeholder combat, movement, enemy, or level systems merely to make the canvas appear playable.
+All characters, setting, art, and gameplay are original. The project takes broad inspiration from classic side-scrolling beat 'em ups without using their characters or assets.

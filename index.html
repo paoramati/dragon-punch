@@ -3,25 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Dragon Punch — an original arcade beat 'em up project.">
-  <title>Dragon Punch</title>
+  <meta name="theme-color" content="#101426">
+  <meta name="description" content="Dragon Punch — an original neon-soaked arcade beat 'em up.">
+  <title>Dragon Punch — Dockside Rumble</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="src/main.js"></script>
 </head>
 <body>
   <main class="shell">
     <header class="header">
-      <div>
-        <p class="eyebrow">ARCADE BEAT 'EM UP PROJECT</p>
-        <h1>Dragon Punch</h1>
-      </div>
-      <span class="status-tag">IN DEVELOPMENT</span>
+      <div><p class="eyebrow">AN ORIGINAL ARCADE BEAT 'EM UP</p><h1>Dragon Punch</h1></div>
+      <span class="status-tag">INSERT COIN · FREE PLAY</span>
     </header>
-    <section class="stage" aria-label="Game viewport">
-      <canvas id="game-canvas" width="960" height="540" aria-label="Empty game viewport"></canvas>
+    <section class="stage" aria-label="Dragon Punch game">
+      <canvas id="game-canvas" width="960" height="540" aria-label="Dragon Punch. Press Enter to start. Use arrow keys or WASD to move, J to punch, K for heavy attack, L for Dragon Burst."></canvas>
     </section>
-    <p class="status" role="status" aria-live="polite">Project scaffold ready. Gameplay has not been implemented.</p>
+    <p class="status" id="game-status" role="status" aria-live="polite">Press Enter to start.</p>
+    <section class="controls" aria-label="Touch game controls">
+      <div class="movement">
+        <button data-action="up" aria-label="Move up">▲</button>
+        <div><button data-action="left" aria-label="Move left">◀</button><button data-action="down" aria-label="Move down">▼</button><button data-action="right" aria-label="Move right">▶</button></div>
+      </div>
+      <div class="attacks">
+        <button data-action="light">PUNCH <small>J</small></button>
+        <button data-action="heavy">HEAVY <small>K</small></button>
+        <button data-action="special">DRAGON <small>L</small></button>
+      </div>
+    </section>
+    <footer>ARROWS / WASD MOVE · J PUNCH · K HEAVY · L DRAGON BURST · M SOUND</footer>
   </main>
 </body>
 </html>
