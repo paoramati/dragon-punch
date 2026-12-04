@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="A small browser game.">
+  <title>Browser Game</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="src/game.js"></script>
+  <script defer src="src/input.js"></script>
+  <script defer src="src/main.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div>
+        <p class="eyebrow">GAME TEMPLATE</p>
+        <h1>Browser Game</h1>
+      </div>
+      <button id="start-button" type="button">Start game</button>
+    </header>
+    <section class="stage" aria-label="Game area">
+      <canvas id="game-canvas" width="800" height="500" aria-label="Game canvas"></canvas>
+    </section>
+    <p id="game-status" class="status" role="status" aria-live="polite">Ready. Press Start game.</p>
+    <p class="help">Move with WASD or arrow keys. Tap or click the game area to move the player.</p>
+  </main>
+</body>
+</html>
