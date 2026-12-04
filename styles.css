@@ -25,7 +25,7 @@ footer { text-align: center; color: #746d82; font-size: .65rem; letter-spacing: 
   .shell { width: min(100% - 16px, 1120px); padding-top: 14px; }
   .header { align-items: flex-start; }
   .status-tag { font-size: .55rem; padding: 7px; }
-  .controls { gap: 7px; }
+  .controls { gap: 7px; flex-wrap: wrap; justify-content: center; }
   .controls button { min-width: 34px; min-height: 40px; font-size: 11px; }
   .movement button { min-width: 30px; }
   .attacks { gap: 4px; }

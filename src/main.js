@@ -13,7 +13,7 @@
   const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 
   let state = "title", last = 0, time = 0, camera = 0, shake = 0;
-  let player, enemies, particles, pickups, score, defeated, wave, combo, comboTimer;
+  let player = null, enemies = [], particles = [], pickups = [], score = 0, defeated = 0, wave = 1, combo = 0, comboTimer = 0;
   let audio = null, muted = true, banner = 0, bannerText = "", spawnTimer = 0;
   let highScore = Number(localStorage.getItem("dragon-punch-high-score") || 0);
 
