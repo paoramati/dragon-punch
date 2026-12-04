@@ -1,14 +1,15 @@
 # Development
 
-## Runtime
+## Current architecture
 
-The game is plain HTML, CSS and JavaScript. There is no bundler and no runtime dependency. Scripts are classic deferred scripts so the project can run directly from `file://`.
+This repository is intentionally an empty game shell.
 
-## Game loop
+- `index.html` defines the page and canvas.
+- `styles.css` defines the responsive presentation.
+- `src/main.js` obtains the canvas context and sizes its backing buffer for the device pixel ratio.
+- `tests/smoke.test.js` verifies that the shell loads without browser errors and fits narrow viewports.
 
-`src/main.js` owns the lifecycle and requestAnimationFrame loop. `src/game.js` owns state, update and rendering. `src/input.js` translates browser events into game actions.
-
-Keep simulation state separate from DOM state. Avoid relying on frame timing for deterministic game rules; use the elapsed-time argument passed to update.
+There is currently no simulation, game loop, input system, player entity, enemy entity, combat logic, level data, or asset pipeline.
 
 ## Checks
 
@@ -17,6 +18,8 @@ npm run check
 npm run test:smoke
 ```
 
-The syntax check runs Node's parser over each source file. The Playwright suite checks startup, keyboard input, pointer input, touch input, resizing and absence of browser errors.
+Browser tests should remain deterministic and independent of remote APIs and external assets.
 
-Browser tests should be deterministic: do not depend on remote APIs, external assets, random initial state or fixed sleep durations when an observable state can be awaited instead.
+## Future implementation
+
+Before adding gameplay, define the core game loop, coordinate system, input model, collision approach, entity lifecycle, camera behavior, and testable gameplay states. Keep those decisions separate from this initial scaffold.
